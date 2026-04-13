@@ -1,0 +1,9 @@
+venv/
+data/
+data_aria/
+insar_results.npz
+sf_debug_100pts.html
+sf_displacement_heatmap.html
+__pycache__/
+*.pyc
+.claude/
